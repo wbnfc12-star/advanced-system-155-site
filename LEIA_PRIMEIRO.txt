@@ -1,19 +1,17 @@
-ADVANCED SYSTEM — SITE COM GALERIA ATUALIZADA
+ADVANCED SYSTEM — SITE COM LINK DO APK ATUALIZADO
 
-Esta versão atualiza a galeria do site com as quatro novas capturas enviadas:
-- Início e status do dispositivo
-- Notificações
-- Localização e mapa
-- Aplicativos e tempo de uso
+A captura da GitHub Release mostra que o novo arquivo publicado chama-se:
+app-release.apk
 
-A tela Minha conta anterior foi mantida. As novas imagens estão em assets/ e os caminhos no index.html já foram ajustados. A galeria foi reorganizada em grade responsiva, com as imagens centralizadas, alinhadas e sem cortes.
+O botão “Continuar para download” foi atualizado para apontar para:
+https://github.com/wbnfc12-star/advanced-system-155-site/releases/download/v1.0.0/app-release.apk
 
 PUBLICAÇÃO:
-1. Extraia o ZIP.
+1. Extraia este ZIP.
 2. Envie todos os arquivos e pastas para a raiz do repositório GitHub Pages, substituindo os arquivos anteriores.
-3. Preserve a pasta assets inteira e todos os arquivos nela.
+3. Preserve toda a pasta assets.
 4. Faça commit/push e aguarde o GitHub Pages atualizar.
-5. Atualize o site no celular limpando/renovando o cache do navegador se as imagens antigas continuarem aparecendo.
+5. Teste o botão no celular.
 
-O link do botão de download continua apontando para o APK da Release v1.0.0:
-https://github.com/wbnfc12-star/advanced-system-155-site/releases/download/v1.0.0/advanced-system.apk
+A galeria atualizada com as quatro capturas novas foi preservada. O tutorial de instalação também foi mantido.
+O APK continua hospedado na GitHub Release, não dentro do repositório do site.
