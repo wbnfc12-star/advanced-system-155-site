@@ -17,13 +17,13 @@
     <p>Para instalar o Advanced System, siga as orientações abaixo. Em alguns aparelhos, pode ser necessário ajustar temporariamente as configurações de segurança do Android.</p>
     <div class="guide-warning"><strong>Atenção — configuração temporária</strong><br>Antes de instalar, confirme que o arquivo foi baixado diretamente desta página oficial. A desativação do Play Protect reduz temporariamente a proteção do aparelho. Faça isso somente se confiar na origem do APK e reative a proteção logo após a instalação. Se o Android informar que o aplicativo é nocivo ou apresentar um alerta de ameaça, interrompa a instalação e procure nosso suporte.</div>
     <ol class="guide-steps">
-      <li><b>1. Baixe o APK oficial</b><span>Toque em “Continuar para download” abaixo e aguarde o arquivo terminar de baixar.</span></li>
-      <li><b>2. Desative temporariamente a verificação do Play Protect</b><span>Abra a Play Store → toque na sua foto de perfil → Play Protect → Configurações (ícone de engrenagem). Desative temporariamente “Verificar apps com o Play Protect”. Os nomes e menus podem variar conforme a versão do Android. Não desative outras proteções.</span></li>
-      <li><b>3. Abra o arquivo APK</b><span>Toque na notificação do download ou abra o APK na pasta Downloads. Se o Android solicitar, permita “Instalar apps desconhecidos” somente para o navegador ou gerenciador de arquivos usado.</span></li>
-      <li><b>4. Instale e reative as proteções</b><span>Conclua a instalação. Em seguida, volte à Play Store → Play Protect → Configurações e ative novamente “Verificar apps com o Play Protect”. Se autorizou uma fonte para instalar apps desconhecidos, revogue também essa permissão.</span></li>
+      <li><b>1. Prepare a instalação</b><span>Abra a Play Store → toque na sua foto de perfil → Play Protect → Configurações (ícone de engrenagem). Se você optar por seguir o procedimento informado nesta página, desative temporariamente “Verificar apps com o Play Protect”. Os nomes dos menus podem variar conforme o aparelho. Faça isso somente se confiar no APK desta página.</span></li>
+      <li><b>2. Baixe o Advanced System</b><span>Toque em “Continuar para download” abaixo e aguarde o arquivo APK terminar de baixar.</span></li>
+      <li><b>3. Abra e instale o APK</b><span>Toque na notificação do download ou abra o arquivo na pasta Downloads. Se o Android solicitar, permita “Instalar apps desconhecidos” somente para o navegador ou gerenciador de arquivos usado e conclua a instalação.</span></li>
+      <li><b>4. Reative as proteções</b><span>Logo após a instalação, volte à Play Store → Play Protect → Configurações e ative novamente “Verificar apps com o Play Protect”. Revogue também a permissão “Instalar apps desconhecidos” concedida ao navegador ou gerenciador de arquivos.</span></li>
     </ol>
     <p class="guide-footnote">Importante: este procedimento é temporário e reduz a proteção do aparelho enquanto a verificação estiver desligada. Só use o APK obtido diretamente neste site. Se o Play Protect identificar o arquivo como nocivo, exibir um alerta de risco ou impedir a instalação mesmo após o procedimento, não tente contornar o bloqueio: interrompa e fale com o suporte. Reative o Play Protect imediatamente após instalar.</p>
-    <button class="btn primary full" type="button" id="startApkDownload">Continuar para download</button><p id="apkDownloadStatus" class="download-note" role="status" aria-live="polite"></p>
+    <a class="btn primary full" href="https://github.com/wbnfc12-star/advanced-system-155-site/releases/download/v1.0.0/advanced-system.apk">Continuar para download</a><p class="download-note">O download será feito diretamente pela página oficial de Releases do GitHub.</p>
   </section>
 </div>
 <script>
@@ -33,28 +33,4 @@ const closeGuide=()=>{guide.classList.remove("open");guide.setAttribute("aria-hi
 openGuide.addEventListener("click",()=>{guide.classList.add("open");guide.setAttribute("aria-hidden","false");document.body.classList.add("guide-open")});
 guide.querySelectorAll("[data-close-guide]").forEach(el=>el.addEventListener("click",closeGuide));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&guide.classList.contains("open"))closeGuide()});
-document.getElementById("startApkDownload").addEventListener("click",async()=>{
-  const button=document.getElementById("startApkDownload");
-  const status=document.getElementById("apkDownloadStatus");
-  button.disabled=true;button.textContent="Preparando download…";status.textContent="Aguarde enquanto verificamos o arquivo.";
-  try{
-    const apkUrl=new URL("downloads/advanced-system.apk",document.baseURI);
-    const response=await fetch(apkUrl.href,{cache:"no-store"});
-    if(!response.ok)throw new Error("O servidor não encontrou o APK (HTTP "+response.status+").");
-    const data=await response.arrayBuffer();
-    const bytes=new Uint8Array(data);
-    if(bytes.length<4||bytes[0]!==0x50||bytes[1]!==0x4b)throw new Error("O servidor não entregou o arquivo APK. Confira se a pasta downloads foi enviada junto com o site.");
-    const apkBlob=new Blob([data],{type:"application/vnd.android.package-archive"});
-    const blobUrl=URL.createObjectURL(apkBlob);
-    const link=document.createElement("a");
-    link.href=blobUrl;link.download="Advanced-System.apk";
-    document.body.appendChild(link);link.click();link.remove();
-    setTimeout(()=>URL.revokeObjectURL(blobUrl),60000);
-    status.textContent="Download iniciado. Depois de baixar, abra Advanced-System.apk na pasta Downloads.";
-    button.textContent="Download iniciado";
-  }catch(error){
-    status.textContent="Não foi possível baixar o aplicativo. "+error.message+" Se o problema continuar, avise nosso suporte.";
-    button.textContent="Tentar novamente";
-  }finally{button.disabled=false}
-});
 </script></body></html>

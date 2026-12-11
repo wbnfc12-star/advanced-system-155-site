@@ -1,15 +1,19 @@
-ADVANCED SYSTEM — SITE COM DOWNLOAD CORRIGIDO E TUTORIAL
+ADVANCED SYSTEM — SITE COM DOWNLOAD PELA GITHUB RELEASE
+
+A versão v1.0.0 foi publicada em GitHub Releases e o site aponta diretamente para o APK anexado à Release.
+
+Link do APK:
+https://github.com/wbnfc12-star/advanced-system-155-site/releases/download/v1.0.0/advanced-system.apk
 
 1. Extraia todos os arquivos deste ZIP.
-2. No repositório do GitHub Pages, envie TODOS os arquivos e pastas para a mesma raiz em que está o index.html.
-3. É obrigatório manter a pasta downloads ao lado de index.html, com este arquivo dentro:
-   downloads/advanced-system.apk
-4. Não coloque a pasta downloads dentro de assets.
+2. Envie TODOS os arquivos e pastas para a raiz do repositório GitHub Pages, substituindo os arquivos anteriores.
+3. Preserve a estrutura index.html, style.css, privacidade.html, termos.html e assets/.
+4. Não é necessário criar a pasta downloads nem enviar o APK de 39,6 MB ao repositório do site.
 5. Faça commit/push e aguarde o GitHub Pages publicar.
-6. Teste o botão “Baixar Advanced System”. O site agora busca o APK, confere se recebeu um arquivo ZIP/APK válido e inicia o download com o nome Advanced-System.apk. Se o arquivo estiver ausente, mostra uma mensagem clara em vez de baixar uma página HTML.
+6. Teste no Android: o botão abre o tutorial e “Continuar para download” leva diretamente ao arquivo APK da Release.
 
-TUTORIAL:
-A tela antes do download apresenta as orientações solicitadas sobre desativar temporariamente a verificação do Play Protect e reativá-la logo após a instalação. Ela é direcionada ao cliente e não menciona conversas internas.
-
-SEGURANÇA:
-Desativar o Play Protect reduz a proteção do aparelho. O cliente deve fazer isso somente se confiar na origem do APK. Se aparecer alerta de aplicativo nocivo, deve interromper a instalação e procurar suporte. O APK fornecido foi incluído em downloads/advanced-system.apk.
+IMPORTANTE:
+- O link é direto para o asset advanced-system.apk da Release v1.0.0 no repositório wbnfc12-star/advanced-system-155-site.
+- O site usa um link normal para o GitHub Releases, sem tentar baixar o arquivo via JavaScript fetch. Isso evita bloqueios de CORS do navegador.
+- O tutorial orienta sobre a configuração temporária do Play Protect conforme solicitado e recomenda reativá-lo logo após a instalação.
+- Se o Play Protect exibir alerta de aplicativo nocivo, o cliente deve interromper a instalação e procurar o suporte.
