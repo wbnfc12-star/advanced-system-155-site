@@ -1,9 +1,15 @@
-ADVANCED SYSTEM — SITE BLACK FUTURISTA
-Pacote completo para publicar no GitHub Pages.
+ADVANCED SYSTEM — SITE COM APK E TUTORIAL PRÉ-INSTALAÇÃO
 
-Envie/substitua todos os arquivos deste pacote na raiz do repositório publicado e mantenha a pasta assets inteira.
-Confirme o commit e aguarde a implantação do GitHub Pages.
+1. Extraia todos os arquivos deste ZIP.
+2. Envie TODOS os arquivos e pastas para a raiz do repositório GitHub Pages, mantendo a estrutura.
+3. A estrutura inclui index.html, style.css, privacidade.html, termos.html, assets/ e downloads/advanced-system.apk.
+4. Faça o commit/push e aguarde o GitHub Pages publicar.
+5. Teste o botão no Android: ele deve abrir o tutorial antes de iniciar o download.
 
-As sete capturas foram atualizadas com as imagens fornecidas.
-Nomes identificáveis, mapa detalhado, notificações promocionais e imagem pessoal da galeria foram ocultados ou substituídos por conteúdo demonstrativo.
-O APK não está disponível para download enquanto permanecer em testes.
+ATENÇÃO SOBRE O PLAY PROTECT:
+- O tutorial explica como desativar temporariamente “Verificar apps com o Play Protect” nas configurações da Play Store e reativar imediatamente após a instalação, conforme solicitado.
+- Desativar essa verificação reduz a proteção do aparelho. O cliente deve fazer isso somente se tiver certeza de que baixou o APK diretamente do site oficial e confia no arquivo.
+- Se o Play Protect identificar o APK como nocivo, exibir alerta de risco ou bloquear a instalação, o tutorial orienta interromper e procurar o suporte, sem contornar um alerta de ameaça.
+- O Android também pode solicitar autorização “Instalar apps desconhecidos” para o navegador/gerenciador de arquivos. O tutorial orienta conceder apenas à fonte usada e revogar depois.
+
+Antes de divulgar, confirme que o APK é a versão de produção pretendida e foi testado em dispositivos compatíveis. Privacidade e Termos ainda precisam de revisão jurídica e operacional.
