@@ -1,17 +1,15 @@
-ADVANCED SYSTEM — SITE COM LINK DO APK ATUALIZADO
+ADVANCED SYSTEM — SITE COM LINK DINÂMICO PARA A ÚLTIMA RELEASE
 
-A captura da GitHub Release mostra que o novo arquivo publicado chama-se:
-app-release.apk
+O botão “Continuar para download” aponta agora para:
+https://github.com/wbnfc12-star/advanced-system-155-site/releases/latest/download/app-release.apk
 
-O botão “Continuar para download” foi atualizado para apontar para:
-https://github.com/wbnfc12-star/advanced-system-155-site/releases/download/v1.0.0/app-release.apk
+Esse endereço solicita o arquivo app-release.apk da Release marcada como Latest no GitHub. Ao publicar versões futuras, mantenha o nome do anexo como app-release.apk e marque a nova Release como Latest.
 
 PUBLICAÇÃO:
-1. Extraia este ZIP.
+1. Extraia o ZIP.
 2. Envie todos os arquivos e pastas para a raiz do repositório GitHub Pages, substituindo os arquivos anteriores.
-3. Preserve toda a pasta assets.
+3. Preserve a pasta assets inteira.
 4. Faça commit/push e aguarde o GitHub Pages atualizar.
 5. Teste o botão no celular.
 
-A galeria atualizada com as quatro capturas novas foi preservada. O tutorial de instalação também foi mantido.
-O APK continua hospedado na GitHub Release, não dentro do repositório do site.
+A galeria, o tutorial e os demais conteúdos foram preservados.
