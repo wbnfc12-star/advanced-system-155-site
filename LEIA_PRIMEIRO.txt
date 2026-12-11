@@ -1,15 +1,15 @@
-ADVANCED SYSTEM — SITE COM APK E TUTORIAL PRÉ-INSTALAÇÃO
+ADVANCED SYSTEM — SITE COM DOWNLOAD CORRIGIDO E TUTORIAL
 
 1. Extraia todos os arquivos deste ZIP.
-2. Envie TODOS os arquivos e pastas para a raiz do repositório GitHub Pages, mantendo a estrutura.
-3. A estrutura inclui index.html, style.css, privacidade.html, termos.html, assets/ e downloads/advanced-system.apk.
-4. Faça o commit/push e aguarde o GitHub Pages publicar.
-5. Teste o botão no Android: ele deve abrir o tutorial antes de iniciar o download.
+2. No repositório do GitHub Pages, envie TODOS os arquivos e pastas para a mesma raiz em que está o index.html.
+3. É obrigatório manter a pasta downloads ao lado de index.html, com este arquivo dentro:
+   downloads/advanced-system.apk
+4. Não coloque a pasta downloads dentro de assets.
+5. Faça commit/push e aguarde o GitHub Pages publicar.
+6. Teste o botão “Baixar Advanced System”. O site agora busca o APK, confere se recebeu um arquivo ZIP/APK válido e inicia o download com o nome Advanced-System.apk. Se o arquivo estiver ausente, mostra uma mensagem clara em vez de baixar uma página HTML.
 
-ATENÇÃO SOBRE O PLAY PROTECT:
-- O tutorial explica como desativar temporariamente “Verificar apps com o Play Protect” nas configurações da Play Store e reativar imediatamente após a instalação, conforme solicitado.
-- Desativar essa verificação reduz a proteção do aparelho. O cliente deve fazer isso somente se tiver certeza de que baixou o APK diretamente do site oficial e confia no arquivo.
-- Se o Play Protect identificar o APK como nocivo, exibir alerta de risco ou bloquear a instalação, o tutorial orienta interromper e procurar o suporte, sem contornar um alerta de ameaça.
-- O Android também pode solicitar autorização “Instalar apps desconhecidos” para o navegador/gerenciador de arquivos. O tutorial orienta conceder apenas à fonte usada e revogar depois.
+TUTORIAL:
+A tela antes do download apresenta as orientações solicitadas sobre desativar temporariamente a verificação do Play Protect e reativá-la logo após a instalação. Ela é direcionada ao cliente e não menciona conversas internas.
 
-Antes de divulgar, confirme que o APK é a versão de produção pretendida e foi testado em dispositivos compatíveis. Privacidade e Termos ainda precisam de revisão jurídica e operacional.
+SEGURANÇA:
+Desativar o Play Protect reduz a proteção do aparelho. O cliente deve fazer isso somente se confiar na origem do APK. Se aparecer alerta de aplicativo nocivo, deve interromper a instalação e procurar suporte. O APK fornecido foi incluído em downloads/advanced-system.apk.
