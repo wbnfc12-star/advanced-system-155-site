@@ -1,19 +1,19 @@
-ADVANCED SYSTEM — SITE COM DOWNLOAD PELA GITHUB RELEASE
+ADVANCED SYSTEM — SITE COM GALERIA ATUALIZADA
 
-A versão v1.0.0 foi publicada em GitHub Releases e o site aponta diretamente para o APK anexado à Release.
+Esta versão atualiza a galeria do site com as quatro novas capturas enviadas:
+- Início e status do dispositivo
+- Notificações
+- Localização e mapa
+- Aplicativos e tempo de uso
 
-Link do APK:
+A tela Minha conta anterior foi mantida. As novas imagens estão em assets/ e os caminhos no index.html já foram ajustados. A galeria foi reorganizada em grade responsiva, com as imagens centralizadas, alinhadas e sem cortes.
+
+PUBLICAÇÃO:
+1. Extraia o ZIP.
+2. Envie todos os arquivos e pastas para a raiz do repositório GitHub Pages, substituindo os arquivos anteriores.
+3. Preserve a pasta assets inteira e todos os arquivos nela.
+4. Faça commit/push e aguarde o GitHub Pages atualizar.
+5. Atualize o site no celular limpando/renovando o cache do navegador se as imagens antigas continuarem aparecendo.
+
+O link do botão de download continua apontando para o APK da Release v1.0.0:
 https://github.com/wbnfc12-star/advanced-system-155-site/releases/download/v1.0.0/advanced-system.apk
-
-1. Extraia todos os arquivos deste ZIP.
-2. Envie TODOS os arquivos e pastas para a raiz do repositório GitHub Pages, substituindo os arquivos anteriores.
-3. Preserve a estrutura index.html, style.css, privacidade.html, termos.html e assets/.
-4. Não é necessário criar a pasta downloads nem enviar o APK de 39,6 MB ao repositório do site.
-5. Faça commit/push e aguarde o GitHub Pages publicar.
-6. Teste no Android: o botão abre o tutorial e “Continuar para download” leva diretamente ao arquivo APK da Release.
-
-IMPORTANTE:
-- O link é direto para o asset advanced-system.apk da Release v1.0.0 no repositório wbnfc12-star/advanced-system-155-site.
-- O site usa um link normal para o GitHub Releases, sem tentar baixar o arquivo via JavaScript fetch. Isso evita bloqueios de CORS do navegador.
-- O tutorial orienta sobre a configuração temporária do Play Protect conforme solicitado e recomenda reativá-lo logo após a instalação.
-- Se o Play Protect exibir alerta de aplicativo nocivo, o cliente deve interromper a instalação e procurar o suporte.
